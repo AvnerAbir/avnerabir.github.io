@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize o domínio quando o site for publicado:
+Sitemap: https://abirsolucoes.com.br/sitemap.xml
