@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>אי אפשר להחליף את הפנים — זיהוי פנים: טכניקה, טעות ופיקוח | ABIR Soluções de TI</title>
+<meta name="description" content="המאמר המלא של מיסטר אביר על זיהוי פנים בביטחון הציבורי: נתוני אימון, אפקט הגזע האחר, איכות תמונה, סף דמיון, אימות אנושי ונוהל אחראי.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="מעקב חכם דורש אתיקה: טכנולוגיה בשירות הביטחון, בלי לוותר על זכויות">
+<meta property="og:description" content="למכונה אין כוונה: היא לומדת מהנתונים שהיא מקבלת. בדיקה מקומית, סף מכויל ואימות אנושי הופכים את הטכנולוגיה לניתנת להגנה.">
+<meta property="og:image" content="assets/mister-abir.jpg">
+<meta property="og:locale" content="he_IL">
+<link rel="alternate" hreflang="pt" href="https://avnerabir.github.io/artigo-reconhecimento-facial.html">
+<link rel="alternate" hreflang="it" href="https://avnerabir.github.io/artigo-reconhecimento-facial-it.html">
+<link rel="alternate" hreflang="en" href="https://avnerabir.github.io/artigo-reconhecimento-facial-en.html">
+<link rel="alternate" hreflang="he" href="https://avnerabir.github.io/artigo-reconhecimento-facial-he.html">
+<link rel="icon" href="assets/logo-abir.jpg">
+<link rel="stylesheet" href="style.css">
+<style>
+.artigo{max-width:820px;margin:0 auto}
+.artigo h1{font-size:clamp(1.9rem,4.5vw,2.8rem)}
+.artigo .assinatura{color:var(--muted);font-weight:600;margin-bottom:8px}
+.artigo .data{color:var(--muted);font-size:.92rem;margin-bottom:36px}
+.artigo h2{font-size:clamp(1.35rem,3vw,1.8rem);margin:44px 0 12px}
+.artigo p{margin-bottom:18px;font-size:1.05rem}
+.artigo ol,.artigo ul{margin:0 0 20px 22px}
+[dir="rtl"] .artigo ol,[dir="rtl"] .artigo ul{margin:0 22px 20px 0}
+.artigo li{margin-bottom:10px;font-size:1.05rem}
+.artigo .fontes{font-size:.92rem;color:var(--muted)}
+.artigo .fontes li{font-size:.92rem;margin-bottom:6px;word-break:break-word}
+.artigo hr{border:none;border-top:2px solid var(--borda);margin:44px 0}
+</style>
+</head>
+<body>
+<div class="faixa"></div>
+<header>
+  <div class="wrap nav">
+    <a class="marca" href="index.html">
+      <img src="assets/logo-abir.jpg" alt="הלוגו של ABIR Soluções de TI">
+      <span><strong>ABIR</strong><small>Soluções de TI</small></span>
+    </a>
+    <button class="btn-menu" aria-label="פתיחת תפריט" aria-expanded="false">☰</button>
+    <ul class="menu">
+      <li><a href="index.html#servicos">שירותים</a></li>
+      <li><a href="index.html#pacotes">חבילות</a></li>
+      <li><a href="index.html#portfolio">תיק עבודות</a></li>
+      <li><a href="artigo-reconhecimento-facial-he.html">מאמר</a></li>
+      <li><a href="contato.html">צור קשר</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+<section>
+  <div class="wrap artigo">
+    <nav class="idiomas" aria-label="Idiomas / Languages" style="display:flex;gap:14px;flex-wrap:wrap;margin:0 0 24px"><a href="artigo-reconhecimento-facial.html" hreflang="pt">Português</a> · <a href="artigo-reconhecimento-facial-it.html" hreflang="it">Italiano</a> · <a href="artigo-reconhecimento-facial-en.html" hreflang="en">English</a> · <a href="artigo-reconhecimento-facial-he.html" hreflang="he" aria-current="page" style="font-weight:700;text-decoration:underline">עברית</a></nav>
+    <span class="selo">מאמר · טכנולוגיה וביטחון ציבורי</span>
+    <h1>מעקב חכם דורש אתיקה: טכנולוגיה בשירות הביטחון, בלי לוותר על זכויות</h1>
+    <p class="assinatura">מאת Mister Abir — ABIR Soluções de TI</p>
+    <p class="data">ברזיליה, ברזיל · דצמבר 2026 · קריאה של כ־6 דקות</p>
+    <p>מצלמות עם זיהוי פנים, רחפנים, מרכזי שליטה משולבים וניתוח של כמויות גדולות של נתונים הם כבר חלק מהביטחון הציבורי בברזיל. מחקר של הסנגוריה הציבורית של האיחוד (Defensoria Pública da União) יחד עם המרכז ללימודי ביטחון ואזרחות (CESeC), שפורסם בשנת 2025, מיפה 376 פרויקטים פעילים של זיהוי פנים במדינה, עם כ־83 מיליון בני אדם שעלולים להיות נתונים לסוג כזה של מעקב. הטכנולוגיה כאן כדי להישאר — והיא יכולה להציל חיים, לאתר נעדרים וללכוד מבוקשים. השאלה המקצועית אינה רק &quot;האם&quot; עלינו להשתמש בה, אלא &quot;איך&quot;: באילו בדיקות, גבולות ופיקוח.</p>
+    <h2>הפנים אינם סיסמה</h2>
+    <p>האתגר הראשון הוא הפרטיות. בניגוד לסיסמה, את הפנים אי אפשר להחליף. בחוק הברזילאי להגנת מידע (LGPD, חוק מס&#x27; 13.709/2018), נתון ביומטרי המקושר לאדם הוא מידע אישי רגיש. נכון שאותו חוק מוציא מתחולתו עיבוד שנעשה למטרות ביטחון ציבורי בלבד (סעיף 4, III) — אבל להחרגה הזו יש תנאי: עיבוד כזה חייב להיות מוסדר בחוק ספציפי, באמצעים מידתיים והכרחיים בלבד, תוך שמירה על הליך הוגן ועל זכויות בעל המידע (סעיף 4, §1). חוק ספציפי כזה, עד היום, אינו קיים בצורה כללית בברזיל. בפועל, המערכות מתקדמות עם כללים מקוטעים — וכלל מקוטע הוא בעיה גם לאזרח וגם למפעיל, שנותר בלי גיבוי נורמטיבי ברור לפעולה.</p>
+    <h2>כשהאלגוריתם טועה, החף מפשע משלם</h2>
+    <p>האתגר השני הוא הטעות: שום מערכת ביומטרית אינה צודקת תמיד, וחיובי כוזב עלול לפגוע בכל אדם.</p>
+    <p>המקרים הקונקרטיים מראים את המחיר האנושי. בסלבדור, בשנת 2022, מאבטח נעצר לעיני אשתו ובנו לאחר שהמערכת הצביעה על דמיון גבוה למבוקש; הוא בילה 26 יום במעצר על פשע שביצע אדם אחר, עד שהסנגוריה הציבורית הוכיחה את חפותו באמצעות טביעות אצבע — והוא איבד את מקום העבודה שהיה אמור להתחיל ימים ספורים לאחר מכן. בארקאז&#x27;ו, באפריל 2024, צעיר הורד מיציע אצטדיון בעקבות טעות של המערכת; ממשלת סרז&#x27;יפה השעתה את השימוש בטכנולוגיה עד לאימוץ נוהל חדש. בארצות הברית, רוברט ויליאמס נעצר בדטרויט בשנת 2020, לעיני משפחתו, בשל זיהוי פנים שגוי; בשנת 2024 העיר הגיעה להסדר של 300 אלף דולר והתחייבה לעולם לא לעצור אדם רק על סמך תוצאת האלגוריתם.</p>
+    <p>הלקח המקצועי ישיר: <strong>התראת מערכת אינה ראיה</strong>. זהו סימן המחייב אימות אנושי, בדיקת מסמכים ויסודות נוספים לפני כל פעולה — ולעולם, כשלעצמו, אינו בסיס למעצר.</p>
+    <p>חלק מהטעות נולד בצילום: תאורה חלשה, זווית גרועה, רזולוציה נמוכה, תנועה, תמונה ישנה או באיכות ירודה במאגר. חלק אחר נמצא ב<strong>סף הדמיון</strong> המוגדר במערכת: סף נמוך יוצר יותר התראות ויותר חיוביים כוזבים; סף גבוה מפחית חיוביים כוזבים, אך עלול להחמיץ את האדם המבוקש. אין סף &quot;נכון&quot; במופשט — יש סף מכויל, מתועד ונבדק מחדש לכל שימוש קונקרטי.</p>
+    <h2>מדוע שיעורי הטעות משתנים בין פנים</h2>
+    <p>שיעור הטעות אינו שווה לכל הפנים, וההסבר העיקרי טכני: נתוני האימון. המחקר <em>Gender Shades</em> (Buolamwini &amp; Gebru, 2018) בדק שלוש מערכות מסחריות ל<strong>סיווג מגדר</strong> — לא לזיהוי משטרתי — ומצא שיעורי טעות של עד 34.7% אצל נשים בעלות גוון עור כהה יותר, לעומת מקסימום 0.8% אצל גברים בעלי גוון עור בהיר יותר. המכון האמריקאי NIST, שהעריך 189 אלגוריתמים לזיהוי פנים בשנת 2019, מצא ששיעורי החיובי הכוזב השתנו לעיתים קרובות פי 10 עד יותר מפי 100 בין קבוצות דמוגרפיות. אלו ראיות טכניות לשינוי בשיעור הטעות בין קבוצות, שיש למדוד בכל מערכת ובכל תנאי שימוש.</p>
+    <p>מחקר של NIST עם אוניברסיטת טקסס, משנת 2011, תיאר את מה שמכונה <strong>אפקט הגזע האחר</strong> באלגוריתמים: מערכות שפותחו במדינות מערביות נטו לדייק יותר עם פנים קווקזיות, ואילו מערכות ממזרח אסיה נטו לדייק יותר עם פנים ממזרח אסיה. בשנת 2019, חלק מהאלגוריתמים שפותחו במדינות אסייתיות לא הראו הבדל דרמטי בחיוביים כוזבים בין פנים אסייתיות לקווקזיות. הדפוס זהה לזה המוכר בבני אדם: מזהים טוב יותר את מה שרואים יותר. למכונה אין כוונה: היא לומדת מהנתונים שהיא מקבלת ומדייקת יותר עם פנים הדומות לאלו שבאימון. מאגר שאינו מגוון דיו מגדיל את הטעות של מי שנותר בתת־ייצוג — והתיקון טכני: אימון מייצג, בדיקה מקומית ומדידה מפורסמת.</p>
+    <p>הסתייגות מתודולוגית חשובה: סטטיסטיקה של הרכב מעצרים — כגון מעקב רשת מצפי הביטחון אחר מעצרים בזיהוי פנים בשנת 2019, שמצא 90.5% שחורים בין 42 המקרים עם מידע על גזע/צבע עור — אינה מודדת, כשלעצמה, את שיעור הטעות של מערכת. מה שמודד טעות הוא בדיקה מבוקרת, עם תמונות ואוכלוסייה הדומות לאלו שבשימוש האמיתי, בתנאי הפעלה אמיתיים. את הבדיקה הזו יש לדרוש לפני הרכישה ולחזור עליה במהלך השימוש.</p>
+    <h2>שקיפות: לאזרח יש זכות לדעת</h2>
+    <p>האתגר השלישי הוא האטימות. מחקר של CESeC יחד עם Lapin (2024), <em>Vigilância por Lentes Opacas</em> (&quot;מעקב דרך עדשות אטומות&quot;), העריך פרויקטים ברזילאיים ומצא ש־70% מתוך 50 הפרויקטים שנבדקו לעומק קיבלו ציון שקיפות נמוך מ־4 מתוך 10, וכ־80% לא הציגו דוח הערכת השפעה על הגנת מידע. בלי שיעור טעות מפורסם, קריטריונים לשימוש, משך שמירת התמונות ותיעוד של מי ניגש לנתונים, אי אפשר לבקר איכות — ומערכת בלי ביקורת מתדרדרת עם הזמן.</p>
+    <p>יש דרכים מוסדיות. הרשות הלאומית להגנת מידע (ANPD), בניתוח פרויקט &quot;אצטדיון בטוח&quot; בשנת 2023, המליצה על דוח הערכת השפעה מפורט, מידע ברור לאזרח, מגבלות שמירה והעדפת אמצעים פחות פולשניים כאשר הם קיימים. אלו אמצעי ממשל ובקרת איכות.</p>
+    <h2>העולם כבר החליט: כן לשימוש, לא לשימוש ללא פיקוח</h2>
+    <p>המגמה הבין־לאומית היא שימוש מותנה בקפדנות. האו&quot;ם, בדוחות משנת 2021 ו־2022, ביקש מורטוריום על זיהוי ביומטרי מרחוק במרחבים ציבוריים עד שיהיו ערבויות לפרטיות והגנות מפני אפליה. האיחוד האירופי, בתקנת הבינה המלאכותית שלו (AI Act, 2024), אסר זיהוי ביומטרי מרחוק בזמן אמת במרחבים ציבוריים למטרות שיטור, ופתח חריגים צרים — חיפוש קורבנות ונעדרים, איום מיידי על החיים, חשודים בפשעים חמורים — תמיד באישור מוקדם של בית משפט או של רשות עצמאית, ובמגבלות זמן ומקום.</p>
+    <p>בברזיל, הצעת חוק המסגרת לבינה מלאכותית (PL 2.338/2023), שאושרה בסנאט בדצמבר 2024 ועדיין נדונה בבית הנבחרים, הולכת בדרך דומה: היא מתייחסת לזיהוי ביומטרי מרחוק בזמן אמת במרחבים ציבוריים כשימוש אסור, עם חריגים לביטחון ציבורי ולהליכים פליליים, כגון חקירה באישור שיפוטי, חיפוש נעדרים וביצוע צווי מעצר. עד שהחוק הספציפי יגיע, אנו פועלים עם כללים מקוטעים.</p>
+    <h2>דרך אחראית</h2>
+    <p>אני תומך בטכנולוגיה בביטחון הציבורי — עם נוהל. מרכזי שליטה מנוהלים היטב, מודיעין ומידע איכותי מגינים על החברה. כדי שזיהוי פנים יהיה כלי שימושי וניתן להגנה, אני מציע שישה צעדים מעשיים:</p>
+    <ol><li><strong>בדיקה מקומית לפני הרכישה</strong>, עם תמונות ואוכלוסייה מהשימוש האמיתי, ושיעורי טעות מפורסמים.</li><li><strong>סף דמיון מכויל</strong>, מתועד ונבדק מחדש מעת לעת.</li><li><strong>אימות אנושי חובה</strong>: שום התראה, כשלעצמה, אינה מובילה למעצר.</li><li><strong>איכות מינימלית של צילום ורישום</strong>, עם תמונות מעודכנות וקריטריונים של תאורה, זווית ורזולוציה.</li><li><strong>ביקורת ותיעוד</strong> של כל שאילתה, עם מטרה מוגדרת ואיסור על סטייה מהשימוש.</li><li><strong>תיקון מהיר ופיצוי</strong> למי שנפגע מטעות של המערכת.</li></ol>
+    <p>עם אימון מתאים, בדיקה מקומית, סף מכויל ואימות אנושי, זיהוי פנים הוא כלי שימושי וניתן להגנה. התמדה, סבלנות, גישה, אמונה וחוסן תקפים גם כאן: להתאמן, לבדוק ולתקן, תמיד.</p>
+    <p><strong>טכנולוגיה טובה היא טכנולוגיה בדוקה, מבוקרת ובשירות ביטחון כולם.</strong></p>
+    <hr>
+    <h2>על המחבר</h2>
+    <p><strong>Mister Abir — ABIR Soluções de TI.</strong> ניסיון בביטחון ציבורי, וכיום עיסוק בטכנולוגיה: אתרי אינטרנט, תוכן ואוטומציה בבטחה.</p>
+    <h2>מקורות</h2>
+    <ul class="fontes"><li>Defensoria Pública da União / CESeC — דוח על זיהוי פנים בביטחון הציבורי (2025): <a href="https://www.dpu.def.br/noticia/30/relatorio-da-dpu-e-cesec-alerta-para-riscos-do-reconhecimento-facial-na-seguranca-publican" target="_blank" rel="noopener">https://www.dpu.def.br/noticia/30/relatorio-da-dpu-e-cesec-alerta-para-riscos-do-reconhecimento-facial-na-seguranca-publican</a></li><li>CESeC / Lapin — <em>Vigilância por Lentes Opacas</em> (2024); CESeC — Panóptico: <a href="https://cesecseguranca.com.br/?p=18435" target="_blank" rel="noopener">https://cesecseguranca.com.br/?p=18435</a></li><li>Rede de Observatórios da Segurança — מעקב אחר מעצרים בזיהוי פנים (2019), דרך Geledés/Brasil de Fato: <a href="https://www.geledes.org.br/cerca-de-90-das-pessoas-presas-com-uso-de-reconhecimento-facial-sao-negras/?amp=1" target="_blank" rel="noopener">https://www.geledes.org.br/cerca-de-90-das-pessoas-presas-com-uso-de-reconhecimento-facial-sao-negras/?amp=1</a></li><li>Buolamwini &amp; Gebru — <em>Gender Shades</em> (PMLR, 2018): <a href="https://www.media.mit.edu/publications/gender-shades-intersectional-accuracy-disparities-in-commercial-gender-classification/" target="_blank" rel="noopener">https://www.media.mit.edu/publications/gender-shades-intersectional-accuracy-disparities-in-commercial-gender-classification/</a></li><li>NIST — FRVT Part 3: Demographic Effects (NISTIR 8280, 2019): <a href="https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software" target="_blank" rel="noopener">https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software</a></li><li>Phillips et al. — <em>An Other-Race Effect for Face Recognition Algorithms</em> (NIST / אוניברסיטת טקסס, 2011).</li><li>LGPD — חוק מס&#x27; 13.709/2018, סעיפים 4, 5 ו־38.</li><li>ANPD — הערה טכנית מס&#x27; 175/2023 (פרויקט &quot;אצטדיון בטוח&quot;).</li><li>או&quot;ם/OHCHR — דוחות A/HRC/48/31 (2021) ו־A/HRC/51/17 (2022): <a href="https://www.ohchr.org/en/documents/thematic-reports/ahrc5117-right-privacy-digital-age" target="_blank" rel="noopener">https://www.ohchr.org/en/documents/thematic-reports/ahrc5117-right-privacy-digital-age</a></li><li>האיחוד האירופי — AI Act (תקנה EU 2024/1689), סעיף 5.</li><li>PL 2.338/2023 — נוסח שאושר בסנאט ב־10/12/2024, נדון בבית הנבחרים.</li><li>מקרה סלבדור (2022), דרך G1 Bahia/Geledés: <a href="https://www.geledes.org.br/com-mais-de-mil-prisoes-na-ba-sistema-de-reconhecimento-facial-e-criticado-por-racismo-algoritmico-inocente-ficou-preso-por-26-dias/?amp=1" target="_blank" rel="noopener">https://www.geledes.org.br/com-mais-de-mil-prisoes-na-ba-sistema-de-reconhecimento-facial-e-criticado-por-racismo-algoritmico-inocente-ficou-preso-por-26-dias/?amp=1</a></li><li>מקרה רוברט ויליאמס (דטרויט) — ACLU: <a href="https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest" target="_blank" rel="noopener">https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest</a></li></ul>
+    <p style="margin-top:36px"><a class="btn" href="index.html">הכירו את ABIR Soluções de TI</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <strong style="font-size:1.2rem">ABIR Soluções de TI</strong>
+        <p>אתרי אינטרנט, תוכן ואוטומציה כדי שהעסק שלך ימכור יותר.<br>ברזיליה, ברזיל · שירות מרחוק</p>
+        <p><a href="mailto:avnerabir@protonmail.com">avnerabir@protonmail.com</a></p>
+      </div>
+      <nav>
+        <a href="index.html#servicos">שירותים</a>
+        <a href="index.html#pacotes">חבילות</a>
+        <a href="index.html#portfolio">תיק עבודות</a>
+        <a href="artigo-reconhecimento-facial-he.html">מאמר</a>
+        <a href="contato.html">צור קשר</a>
+      </nav>
+    </div>
+    <p class="copy">© <span id="ano">2026</span> ABIR Soluções de TI. כל הזכויות שמורות.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
