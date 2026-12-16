@@ -257,3 +257,6 @@ footer a:hover{color:#fff}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important}
 }
+
+.whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:999;background:#25d366;color:#fff;font-weight:700;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.whatsapp-float:hover{background:#1eb856}
