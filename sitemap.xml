@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://avnerabir.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://avnerabir.github.io/contato.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://avnerabir.github.io/privacidade.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial-en.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial-he.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://avnerabir.github.io/artigo-protecao-menores-ia.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://avnerabir.github.io/artigo-protecao-menores-ia-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-apagao-internet-en.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-apagao-internet-he.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-apagao-internet-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-apagao-internet.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-gta6-modo-online-en.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-gta6-modo-online-he.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-gta6-modo-online-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-gta6-modo-online.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-protecao-idosos-fraudes-en.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-protecao-idosos-fraudes-he.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-protecao-idosos-fraudes-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-protecao-idosos-fraudes.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://avnerabir.github.io/artigo-protecao-menores-ia-en.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://avnerabir.github.io/artigo-protecao-menores-ia-he.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-protecao-menores-ia-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-protecao-menores-ia.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial-en.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial-he.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial-it.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/artigo-reconhecimento-facial.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/contato.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://avnerabir.github.io/index.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://avnerabir.github.io/privacidade.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>
