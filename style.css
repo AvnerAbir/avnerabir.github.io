@@ -260,3 +260,17 @@ footer a:hover{color:#fff}
 
 .whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:999;background:#25d366;color:#fff;font-weight:700;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .whatsapp-float:hover{background:#1eb856}
+
+/* Afiliados — componente único (UX 17/12/2026): card responsivo, alvo de toque >=48px,
+   foco visível, sem pop-up, sem cobrir conteúdo, respeita reduced-motion */
+.afiliados{background:#fffaf0;border:1px solid #d8cdb2;border-radius:16px;padding:1.2rem 1.4rem;margin:2rem auto;max-width:960px}
+.afiliados .selo{text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:800;color:#c96a2c;margin:0 0 .4rem}
+.afiliados h2{margin-top:0;font-size:1.3rem}
+.afiliados-grid{list-style:none;margin:1rem 0;padding:0;display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.afiliado-card{display:flex;flex-direction:column;justify-content:space-between;gap:.7rem;height:100%;box-sizing:border-box;background:#fff;border:1px solid #d8cdb2;border-radius:12px;padding:.9rem 1rem;text-decoration:none;color:#2b2b26;min-height:48px;transition:transform .15s ease,box-shadow .15s ease}
+.afiliado-card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(43,43,38,.12)}
+.afiliado-card:focus-visible{outline:3px solid #c96a2c;outline-offset:2px}
+.afiliado-card .desc{display:block;font-weight:400;font-size:.95rem;margin-top:.25rem}
+.afiliado-card .loja{align-self:flex-start;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#fff;background:#c96a2c;border-radius:999px;padding:.35rem .75rem}
+.afiliados .transparencia{color:#5d5a4f;font-size:.88rem;margin:0}
+@media (prefers-reduced-motion:reduce){.afiliado-card{transition:none}.afiliado-card:hover{transform:none}}
