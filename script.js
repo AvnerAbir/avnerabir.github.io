@@ -49,3 +49,37 @@
     });
   }
 })();
+
+
+// Newsletter ABIR — colar no fim do script.js (17/12/2026)
+// Enquanto o endpoint do Brevo estiver pendente, bloqueia o envio e avisa
+// honestamente no idioma da página (nenhum cadastro se perde em silêncio).
+(function () {
+  document.querySelectorAll('form[data-newsletter]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      var msg = form.querySelector('.msg');
+      var email = form.querySelector('input[type="email"]');
+      var consent = form.querySelector('input[type="checkbox"]');
+      function erro(texto) {
+        e.preventDefault();
+        if (msg) { msg.textContent = texto; msg.classList.add('erro'); }
+      }
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) {
+        erro(form.getAttribute('data-msg-email') || 'Confira o e-mail digitado.');
+        if (email) email.focus();
+        return;
+      }
+      if (!consent || !consent.checked) {
+        erro(form.getAttribute('data-msg-consent') || 'Marque a caixa de consentimento para continuar.');
+        if (consent) consent.focus();
+        return;
+      }
+      if ((form.getAttribute('action') || '').indexOf('PENDENTE') !== -1) {
+        erro(form.getAttribute('data-msg-pending') || 'O cadastro abre em breve. Tente novamente em alguns dias.');
+        return;
+      }
+      if (msg) { msg.classList.remove('erro'); msg.textContent = form.getAttribute('data-msg-ok') || 'Obrigado! Confira seu e-mail para confirmar.'; }
+      // Envio normal para o Brevo (double opt-in confirma por e-mail).
+    });
+  });
+})();
